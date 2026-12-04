@@ -7,6 +7,8 @@ print("3- Kelvin para Celcius")
 print("4- Celcius para Kelvin")
 print("5- Fahrenheit para Kelvin")
 print("6- Kelvin para Fahrenheit")
+print("7- Celcius para RØmer")
+print("8- RØmer para Celcius")
 
 opcao = float(input())
 
@@ -51,6 +53,20 @@ elif opcao == 6:
     fahrenheit = (kelvin - 273.15) * 9/5 + 32
 
     print("A conversão de Kelvin para Fahrenheit é: ", round(fahrenheit, 6), "°F")
+
+elif opcao == 7:
+    print("Conversão de Celsius  para RØmer")
+    Celsius  = float(input("Digite a temperatura:"))
+    RØmer = (Celsius * 21 / 40) + 7.5
+
+    print("A conversão de Celsius  para RØmer é: ", round(RØmer, 7), "Rø")
+
+elif opcao == 8:
+    print("Conversão de RØmer para Celsius ")
+    RØmer = float(input("Digite a temperatura:"))
+    Celsius = (RØmer - 7.5) * 40 / 21
+
+    print("A conversão de RØmer para Celsius  é: ", round(Celsius , 8), "°C")
 
 else: 
     print("Digite uma das opções para ser feita a conversao!")
