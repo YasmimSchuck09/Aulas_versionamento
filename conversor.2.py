@@ -5,6 +5,8 @@ print("1- Fahrenheit para Celcius")
 print("2- Celcius para Fahrenheit")
 print("3- Kelvin para Celcius")
 print("4- Celcius para Kelvin")
+print("5- Fahrenheit para Kelvin")
+print("6- Kelvin para Fahrenheit")
 
 opcao = float(input())
 
@@ -35,6 +37,20 @@ elif opcao == 4:
     kelvin = celsius + 273.15
 
     print("A conversão de Celsius para Kelvin é: ", round(kelvin, 4), "K")
+
+elif opcao == 5:
+    print("Conversão de Fahrenheit para Kelvin")
+    fahrenheit = float(input("Digite a temperatura:"))
+    Kelvin = (fahrenheit - 32) * 5/9 + 273.15
+
+    print("A conversão de Fahrenheit para Kelvin é: ", round(Kelvin, 5), "K")
+
+elif opcao == 6:
+    print("Conversão de Kelvin para Fahrenheit")
+    kelvin = float(input("Digite a temperatura:"))
+    fahrenheit = (kelvin - 273.15) * 9/5 + 32
+
+    print("A conversão de Kelvin para Fahrenheit é: ", round(fahrenheit, 6), "°F")
 
 else: 
     print("Digite uma das opções para ser feita a conversao!")
