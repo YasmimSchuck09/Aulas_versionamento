@@ -13,6 +13,9 @@ print("9- Celsius para Newton")
 print("10- Newton para Celsius")
 print("11- Celsius para Delisle")
 print("12- Delisle para Celsius")
+print("13- Celsius para Réaumur")
+print("14- Réaumur para Celsius")
+
 
 opcao = float(input("Opção:"))
 
@@ -107,7 +110,24 @@ elif opcao == 12:
     print("Conversão de Delisle para Celsius")
     Delisle = float(input("Digite a temperatura:"))
     Celsius =  100 - (Delisle * 2 / 3)
+
     print("A conversão de Delisle para Celsius é: ", round(Celsius, 12), "°C")
+
+
+elif opcao == 13:
+    print("Conversão de Celsius para Réaumur ")
+    Celsius = float(input("Digite a temperatura:"))
+    Réaumur = Celsius * 0.8
+
+    print("A conversão de Celsius para Réaumur é: ", round(Réaumur, 13), "R")
+
+
+elif opcao == 14:
+    print("Conversão de Réaumur para Celsius")
+    Réaumur = float(input("Digite a temperatura:"))
+    Celsius = Réaumur * 1.25
+
+    print("A conversão de Réaumur para Celsius é: ", round(Celsius, 14), "°C")
     
 else: 
     print("Digite uma das opções para ser feita a conversao!")
