@@ -15,7 +15,8 @@ print("11- Celsius para Delisle")
 print("12- Delisle para Celsius")
 print("13- Celsius para Réaumur")
 print("14- Réaumur para Celsius")
-
+print("15- Celsius para Rankine")
+print("16- Rankine para Celsius")
 
 opcao = float(input("Opção:"))
 
@@ -128,6 +129,23 @@ elif opcao == 14:
     Celsius = Réaumur * 1.25
 
     print("A conversão de Réaumur para Celsius é: ", round(Celsius, 14), "°C")
-    
+
+
+elif opcao == 15:
+    print("Conversão de Celsius para Rankine")
+    Celsius = float(input("Digite a temperatura:"))
+    Rankine = (Celsius * 9 / 5) + 491.67
+
+    print("A conversão de Celsius para Rankine é: ", round(Rankine, 2), "Ra")
+
+
+elif opcao == 16:
+    print("Conversão de Rankine para Celsius")
+    Rankine = float(input("Digite a temperatura:"))
+    Celsius = (Rankine - 491.67) * 5 / 9
+
+    print("A conversão de Rankine para Celsius é: ", round(Celsius, 2), "°C")
+
+
 else: 
     print("Digite uma das opções para ser feita a conversao!")
